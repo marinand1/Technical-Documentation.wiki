@@ -1,1 +1,1 @@
-Essentials of Tableu
+This guide will show some basic steps of using xMind tool.
