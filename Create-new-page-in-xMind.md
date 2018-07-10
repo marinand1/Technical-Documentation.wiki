@@ -5,3 +5,5 @@
 2. Choose a layout.
 
 3. Click on "Create" bottom at the bottom of the page.
+
+https://user-images.githubusercontent.com/40296836/42527062-4b0e60c0-8480-11e8-9d82-92b029c160b7.PNG
